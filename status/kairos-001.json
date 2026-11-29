@@ -1,22 +1,22 @@
 {
   "id": "kairos-001",
   "status": "standing",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-11-29",
   "last_run": {
     "id": "kairos-001",
-    "date": "2026-11-26",
+    "date": "2026-11-29",
     "target": "pinned",
     "commit": "de493b03f3e68b2eefec7783cc770c58cf0b69bd",
-    "runner": "local:apple-m4-pro",
-    "duration_s": 103.5,
+    "runner": "github-actions:ubuntu-24.04",
+    "duration_s": 17.6,
     "exit_code": 0,
     "value": 0.0,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/kairos-001/2026-11-26.json"
+    "path": "runs/kairos-001/2026-11-29.json"
   },
   "head_last_run": null,
-  "ledger_commit": "5f04ea72dd165f0532fc051d098113bb98389b7d",
-  "updated": "2026-11-26T02:35:19Z"
+  "ledger_commit": "d62cca822c0900ac384d2938e4f2491692416b9e",
+  "updated": "2026-11-29T13:02:10Z"
 }
