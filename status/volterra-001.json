@@ -1,16 +1,16 @@
 {
   "id": "volterra-001",
   "status": "standing",
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-11-30",
   "last_run": {
     "id": "volterra-001",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "target": "pinned",
     "commit": "26180ffcc1a45a673840182cca652d5fc0ee8e66",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 4.7,
+    "duration_s": 6.5,
     "exit_code": 0,
-    "value": 1.7763568394002505e-15,
+    "value": 4.440892098500626e-16,
     "guards": [
       {
         "key": "trapezoid_max_err",
@@ -20,17 +20,17 @@
     ],
     "passed": true,
     "error": null,
-    "path": "runs/volterra-001/2026-11-29.json"
+    "path": "runs/volterra-001/2026-11-30.json"
   },
   "head_last_run": {
     "id": "volterra-001",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "target": "head",
     "commit": "de827f3b59fd705f5507f8a3fde8d960316693ff",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 4.9,
+    "duration_s": 6.4,
     "exit_code": 0,
-    "value": 1.7763568394002505e-15,
+    "value": 4.440892098500626e-16,
     "guards": [
       {
         "key": "trapezoid_max_err",
@@ -40,8 +40,8 @@
     ],
     "passed": true,
     "error": null,
-    "path": "runs/volterra-001/2026-11-29-head.json"
+    "path": "runs/volterra-001/2026-11-30-head.json"
   },
-  "ledger_commit": "b6ea5d9ede358e4e05a98310de69bc56f80c08c1",
-  "updated": "2026-11-29T11:38:43Z"
+  "ledger_commit": "a72ebff8641522ef91b47aa87cd6c6203aaa3f7a",
+  "updated": "2026-11-30T13:05:18Z"
 }
