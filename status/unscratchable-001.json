@@ -1,10 +1,10 @@
 {
   "id": "unscratchable-001",
   "status": "standing",
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-01",
   "last_run": {
     "id": "unscratchable-001",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "target": "pinned",
     "commit": "831f6fa2383a42903e0714947536533acb5b9718",
     "runner": "github-actions:ubuntu-24.04",
@@ -14,11 +14,11 @@
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/unscratchable-001/2026-11-30.json"
+    "path": "runs/unscratchable-001/2026-12-01.json"
   },
   "head_last_run": {
     "id": "unscratchable-001",
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "target": "head",
     "commit": "365a25fb51ab2d097663a6e66e6199317a614105",
     "runner": "github-actions:ubuntu-24.04",
@@ -28,8 +28,8 @@
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/unscratchable-001/2026-11-30-head.json"
+    "path": "runs/unscratchable-001/2026-12-01-head.json"
   },
-  "ledger_commit": "a72ebff8641522ef91b47aa87cd6c6203aaa3f7a",
-  "updated": "2026-11-30T13:05:18Z"
+  "ledger_commit": "f6f5e86fe043fd49bcb9b3a1b0df5e7d1cb5322d",
+  "updated": "2026-12-01T20:37:29Z"
 }
