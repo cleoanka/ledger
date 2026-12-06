@@ -1,22 +1,22 @@
 {
   "id": "atlas-002",
   "status": "standing",
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-12-06",
   "last_run": {
     "id": "atlas-002",
-    "date": "2026-11-29",
+    "date": "2026-12-06",
     "target": "pinned",
     "commit": "b1340825d641d783e8e658732c11d1baed8cf333",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 71.1,
+    "duration_s": 66.7,
     "exit_code": 0,
     "value": 0.7135349999999999,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/atlas-002/2026-11-29.json"
+    "path": "runs/atlas-002/2026-12-06.json"
   },
   "head_last_run": null,
-  "ledger_commit": "d62cca822c0900ac384d2938e4f2491692416b9e",
-  "updated": "2026-11-29T13:02:10Z"
+  "ledger_commit": "f5b55ad36e5b43a3fc0c6f41a6c5eb247b015fd0",
+  "updated": "2026-12-06T12:58:33Z"
 }

@@ -1,0 +1,15 @@
+{
+  "id": "kairos-001",
+  "date": "2026-12-06",
+  "target": "pinned",
+  "commit": "de493b03f3e68b2eefec7783cc770c58cf0b69bd",
+  "runner": "github-actions:ubuntu-24.04",
+  "command": "python -m pytest tests/bridge/test_causal_bus.py -q --junitxml=result.xml",
+  "duration_s": 18.4,
+  "exit_code": 0,
+  "value": 0.0,
+  "guards": [],
+  "passed": true,
+  "error": null,
+  "stdout_tail": "l (9.2 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.2/9.2 MB 366.2 MB/s eta 0:00:00\nDownloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)\nDownloading joblib-1.6.0-py3-none-any.whl (306 kB)\nDownloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)\nDownloading narwhals-2.30.0-py3-none-any.whl (510 kB)\nDownloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)\nDownloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)\n   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 376.5 MB/s eta 0:00:00\nDownloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)\nDownloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)\nDownloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)\nDownloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)\nBuilding wheels for collected packages: kairos\n  Building editable for kairos (pyproject.toml): started\n  Building editable for kairos (pyproject.toml): finished with status 'done'\n  Created wheel for kairos: filename=kairos-1.0.0-0.editable-py3-none-any.whl size=15508 sha256=f5dc5e7701f669153c9123c7572de02cca49db476be66553667252a0ed495170\n  Stored in directory: /tmp/pip-ephem-wheel-cache-upg8ke0l/wheels/fa/e4/03/fee64fa3be097da85b79edb804879510b9e4ef176978def0ce\nSuccessfully built kairos\nInstalling collected packages: websockets, tzdata, threadpoolctl, pygments, pyarrow, pluggy, packaging, numpy, narwhals, mdurl, iniconfig, cloudpickle, scipy, python-dateutil, pytest, markdown-it-py, joblib, scikit-learn, rich, pandas, kairos\nSuccessfully installed cloudpickle-3.1.3 iniconfig-2.3.1 joblib-1.6.0 kairos-1.0.0 markdown-it-py-4.3.0 mdurl-0.1.2 narwhals-2.30.0 numpy-2.5.5 packaging-26.4 pandas-3.1.2 pluggy-1.7.0 pyarrow-26.0.1 pygments-2.21.0 pytest-9.2.0 python-dateutil-4.0.0 rich-15.0.0 scikit-learn-1.9.1 scipy-1.18.1 threadpoolctl-3.8.0 tzdata-2026.6 websockets-17.4\n.............                                                            [100%]\n13 passed in 0.13s\n"
+}
