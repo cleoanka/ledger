@@ -1,35 +1,35 @@
 {
   "id": "atlas-001",
   "status": "standing",
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-11",
   "last_run": {
     "id": "atlas-001",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "target": "pinned",
     "commit": "b1340825d641d783e8e658732c11d1baed8cf333",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 83.5,
+    "duration_s": 66.0,
     "exit_code": 0,
     "value": 0.9468616666666667,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/atlas-001/2026-12-10.json"
+    "path": "runs/atlas-001/2026-12-11.json"
   },
   "head_last_run": {
     "id": "atlas-001",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "target": "head",
     "commit": "004a618248260f65a57488db0d3dfd8109e4e8ee",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 70.5,
+    "duration_s": 61.3,
     "exit_code": 0,
     "value": 0.9468616666666667,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/atlas-001/2026-12-10-head.json"
+    "path": "runs/atlas-001/2026-12-11-head.json"
   },
-  "ledger_commit": "73e6a60aafe374a0f1ecc40718ba947cedef4258",
-  "updated": "2026-12-10T17:51:21Z"
+  "ledger_commit": "525ea344b88c282cac4c5bbca72b18a5d1fbf189",
+  "updated": "2026-12-11T19:08:13Z"
 }
