@@ -1,35 +1,35 @@
 {
   "id": "zeno-001",
   "status": "standing",
-  "last_verified": "2026-12-11",
+  "last_verified": "2026-12-12",
   "last_run": {
     "id": "zeno-001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "target": "pinned",
     "commit": "493eed8b2bdc8d31b743bb4deaf5804ba037c45d",
     "runner": "github-actions:macos-15",
-    "duration_s": 46.6,
+    "duration_s": 40.6,
     "exit_code": 0,
     "value": 0.94565,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/zeno-001/2026-12-11.json"
+    "path": "runs/zeno-001/2026-12-12.json"
   },
   "head_last_run": {
     "id": "zeno-001",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "target": "head",
     "commit": "c2402161cd55ef68e2f12a98a790139b90fe2d55",
     "runner": "github-actions:macos-15",
-    "duration_s": 29.9,
+    "duration_s": 35.6,
     "exit_code": 0,
     "value": 0.94565,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/zeno-001/2026-12-11-head.json"
+    "path": "runs/zeno-001/2026-12-12-head.json"
   },
-  "ledger_commit": "525ea344b88c282cac4c5bbca72b18a5d1fbf189",
-  "updated": "2026-12-11T19:06:03Z"
+  "ledger_commit": "ff60aff419aa8fc57a8ea4cdac66e718a5f099fe",
+  "updated": "2026-12-12T17:49:18Z"
 }
