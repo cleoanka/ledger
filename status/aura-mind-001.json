@@ -1,22 +1,22 @@
 {
   "id": "aura-mind-001",
   "status": "standing",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-13",
   "last_run": {
     "id": "aura-mind-001",
-    "date": "2026-12-06",
+    "date": "2026-12-13",
     "target": "pinned",
     "commit": "2ab893dfc22ea395b76e88092ab895f1f753848a",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 69.8,
+    "duration_s": 71.3,
     "exit_code": 0,
     "value": 0.0,
     "guards": [],
     "passed": true,
     "error": null,
-    "path": "runs/aura-mind-001/2026-12-06.json"
+    "path": "runs/aura-mind-001/2026-12-13.json"
   },
   "head_last_run": null,
-  "ledger_commit": "f5b55ad36e5b43a3fc0c6f41a6c5eb247b015fd0",
-  "updated": "2026-12-06T12:58:33Z"
+  "ledger_commit": "e0fc8aa98d86d2ff896b3d1db9b0bf9b0603e5ca",
+  "updated": "2026-12-13T18:54:57Z"
 }
