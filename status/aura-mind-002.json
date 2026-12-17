@@ -1,14 +1,14 @@
 {
   "id": "aura-mind-002",
   "status": "standing",
-  "last_verified": "2026-12-16",
+  "last_verified": "2026-12-17",
   "last_run": {
     "id": "aura-mind-002",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "target": "pinned",
     "commit": "2ab893dfc22ea395b76e88092ab895f1f753848a",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 33.5,
+    "duration_s": 31.4,
     "exit_code": 0,
     "value": 0.0,
     "guards": [
@@ -20,15 +20,15 @@
     ],
     "passed": true,
     "error": null,
-    "path": "runs/aura-mind-002/2026-12-16.json"
+    "path": "runs/aura-mind-002/2026-12-17.json"
   },
   "head_last_run": {
     "id": "aura-mind-002",
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "target": "head",
     "commit": "43d1204e9c5e3cc227e86c74d138d6aab7e97be3",
     "runner": "github-actions:ubuntu-24.04",
-    "duration_s": 30.0,
+    "duration_s": 31.1,
     "exit_code": 0,
     "value": 0.0,
     "guards": [
@@ -40,8 +40,8 @@
     ],
     "passed": true,
     "error": null,
-    "path": "runs/aura-mind-002/2026-12-16-head.json"
+    "path": "runs/aura-mind-002/2026-12-17-head.json"
   },
-  "ledger_commit": "227c49e07d0f30e555e233c47eb8764164a34ba8",
-  "updated": "2026-12-16T14:03:31Z"
+  "ledger_commit": "4e9d234b168a5410bdc1a6054ffc3b595aae28fa",
+  "updated": "2026-12-17T09:24:10Z"
 }
