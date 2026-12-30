@@ -33,7 +33,7 @@
     "budget_min": 10,
     "runs_on": "ubuntu-24.04"
   },
-  "status": "standing",
+  "status": "drifting",
   "history": [
     {
       "date": "2026-11-26",
@@ -52,6 +52,15 @@
         "en": "First assignment: the re-run at the pinned commit is within the rule (runs/atlas-001/2026-11-26-2.json)."
       },
       "by": "cleoanka"
+    },
+    {
+      "date": "2026-12-30",
+      "status": "drifting",
+      "reason": {
+        "tr": "Sabitlenmiş commit'teki yeniden çalıştırma kuralın dışında kaldı ya da tamamlanmadı (runs/atlas-001/2026-12-30.json).",
+        "en": "The re-run at the pinned commit fell outside the rule or did not complete (runs/atlas-001/2026-12-30.json)."
+      },
+      "by": "ci"
     }
   ],
   "head_check": true,

@@ -1,0 +1,15 @@
+{
+  "id": "atlas-001",
+  "date": "2026-12-30",
+  "target": "pinned",
+  "commit": "b1340825d641d783e8e658732c11d1baed8cf333",
+  "runner": "github-actions:ubuntu-24.04",
+  "command": "python src/evaluate.py",
+  "duration_s": 22.6,
+  "exit_code": 1,
+  "value": 0.9468616666666667,
+  "guards": [],
+  "passed": false,
+  "error": "command exited with code 1",
+  "stdout_tail": "aceback (most recent call last):\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/src/src/evaluate.py\", line 83, in <module>\n    run(dataset=a.dataset, trials=a.trials)\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/src/src/evaluate.py\", line 50, in run\n    X, y = R.get(name, dataset)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/src/src/representations.py\", line 117, in get\n    return REGISTRY[name][0](dataset)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/src/src/representations.py\", line 67, in raw_pixels\n    return load_eval_pixels(dataset)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/src/src/representations.py\", line 59, in load_eval_pixels\n    return _mnist_pixels()\n           ^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/src/src/representations.py\", line 36, in _mnist_pixels\n    d = fetch_openml(\"mnist_784\", version=1, as_frame=False, parser=\"liac-arff\")\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/venv/lib/python3.12/site-packages/sklearn/utils/_param_validation.py\", line 218, in wrapper\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/venv/lib/python3.12/site-packages/sklearn/datasets/_openml.py\", line 1034, in fetch_openml\n    data_info = _get_data_info_by_name(\n                ^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/venv/lib/python3.12/site-packages/sklearn/datasets/_openml.py\", line 370, in _get_data_info_by_name\n    json_data = _get_json_content_from_openml_api(\n                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"$WORK/atlas-b134082-pinned-d2e3cce0/venv/lib/python3.12/site-packages/sklearn/datasets/_openml.py\", line 281, in _get_json_content_from_openml_api\n    raise OpenMLError(error_message)\nsklearn.datasets._openml.OpenMLError: Dataset mnist_784 with version 1 not found.\n"
+}
